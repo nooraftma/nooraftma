@@ -1,22 +1,22 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1b3a,60:1d3a73,100:e8f72b&height=220&section=header&text=Noora%20Fathima&fontColor=ffffff&fontSize=52&fontAlignY=38&animation=fadeIn&desc=Junior%20Software%20Tester&descColor=e8f72b&descAlignY=60&descSize=20" width="100%" alt="Noora Fathima, Junior Software Tester" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2433,55:5b3f8c,100:f28c50&height=220&section=header&text=Noora%20Fathima&fontColor=ffffff&fontSize=52&fontAlignY=38&animation=fadeIn&desc=Junior%20Software%20Tester&descColor=ffc08f&descAlignY=60&descSize=20" width="100%" alt="Noora Fathima, Junior Software Tester" />
 
 <a href="https://github.com/nooraftma">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1200&color=1D3A73&center=true&vCenter=true&width=620&height=36&lines=I+break+software+before+users+do.;Manual+%26+API+testing+with+Postman;SQL+data+validation;Building+automation+with+Playwright" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1200&color=F28C50&center=true&vCenter=true&width=620&height=36&lines=I+break+software+before+users+do.;Manual+%26+API+testing+with+Postman;SQL+data+validation;Building+automation+with+Playwright" alt="Typing animation" />
 </a>
 
 <br/><br/>
 
-![Open to work](https://img.shields.io/badge/Open_to-Software_Tester_Roles-e8f72b?style=for-the-badge&labelColor=0b1b3a)
-![Company](https://img.shields.io/badge/HYZ_Ventures-Technopark-1d3a73?style=for-the-badge)
-![Location](https://img.shields.io/badge/Kerala-India-cfe3f7?style=for-the-badge&labelColor=0b1b3a)
+![Open to work](https://img.shields.io/badge/Open_to-Software_Tester_Roles-f28c50?style=for-the-badge&labelColor=1e2433)
+![Company](https://img.shields.io/badge/HYZ_Ventures-Technopark-5b3f8c?style=for-the-badge)
+![Location](https://img.shields.io/badge/Kerala-India-e86aa8?style=for-the-badge&labelColor=1e2433)
 
 <br/>
 
-[![Email](https://img.shields.io/badge/Email-0b1b3a?style=flat-square&logo=gmail&logoColor=e8f72b)](mailto:nooraftma007@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-e8f72b?style=flat-square&logo=googlechrome&logoColor=0b1b3a)](https://YOUR-PORTFOLIO-URL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1d3a73?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-1e2433?style=flat-square&logo=gmail&logoColor=f28c50)](mailto:nooraftma007@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-f28c50?style=flat-square&logo=googlechrome&logoColor=1e2433)](https://YOUR-PORTFOLIO-URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-5b3f8c?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN)
 
 </div>
 
@@ -32,18 +32,18 @@ I also have working knowledge of React.js and Express.js, and I'm building test 
 
 ### Test run
 
-text
+```text
 > smoke suite .................... passed
 > API validation (Postman) ....... 200 OK
 > SQL data validation ............ matched
 > edge case ...................... defect logged
 > retest after fix ............... passed
-
+```
 
 ### Experience
 
-*Junior Software Tester* · HYZ Ventures Intl. Pvt. Ltd., Technopark, Trivandrum
-Dec 2025 – Dec 2026
+**Junior Software Tester** · HYZ Ventures Intl. Pvt. Ltd., Technopark, Trivandrum
+*Dec 2025 – Dec 2026*
 
 - Designed and executed test cases from SRS and business requirements, covering UI, functionality and end-to-end workflows
 - Performed functional, regression, smoke and sanity testing; logged defects with clear reproduction steps and verified fixes through retesting
@@ -54,16 +54,16 @@ Dec 2025 – Dec 2026
 
 ### Skills
 
-![Manual](https://img.shields.io/badge/Manual_Testing-0b1b3a?style=flat-square)
-![Functional](https://img.shields.io/badge/Functional-0b1b3a?style=flat-square)
-![Regression](https://img.shields.io/badge/Regression-0b1b3a?style=flat-square)
-![Smoke](https://img.shields.io/badge/Smoke-0b1b3a?style=flat-square)
-![Sanity](https://img.shields.io/badge/Sanity-0b1b3a?style=flat-square)
-![UAT](https://img.shields.io/badge/UAT-0b1b3a?style=flat-square)
+![Manual](https://img.shields.io/badge/Manual_Testing-5b3f8c?style=flat-square)
+![Functional](https://img.shields.io/badge/Functional-5b3f8c?style=flat-square)
+![Regression](https://img.shields.io/badge/Regression-5b3f8c?style=flat-square)
+![Smoke](https://img.shields.io/badge/Smoke-5b3f8c?style=flat-square)
+![Sanity](https://img.shields.io/badge/Sanity-5b3f8c?style=flat-square)
+![UAT](https://img.shields.io/badge/UAT-5b3f8c?style=flat-square)
 
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![REST](https://img.shields.io/badge/REST_API-1d3a73?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-1d3a73?style=flat-square&logo=mysql&logoColor=white)
+![REST](https://img.shields.io/badge/REST_API-f28c50?style=flat-square&labelColor=1e2433)
+![SQL](https://img.shields.io/badge/SQL-f28c50?style=flat-square&logo=mysql&logoColor=1e2433)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white)
 
@@ -78,7 +78,7 @@ Dec 2025 – Dec 2026
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
-*Documentation:* Test Cases · Test Scenarios · Test Data Preparation · Defect Reporting · Retesting · SDLC · STLC
+**Documentation:** Test Cases · Test Scenarios · Test Data Preparation · Defect Reporting · Retesting · SDLC · STLC
 
 ### Projects tested
 
@@ -94,21 +94,21 @@ Dec 2025 – Dec 2026
 
 ### How I test
 
-Understand → Design → Execute → Report → Retest → Document
+`Understand` → `Design` → `Execute` → `Report` → `Retest` → `Document`
 
-1. *Understand*: study the SRS and business requirements to find gaps before testing starts
-2. *Design*: write scenarios and test cases, prepare test data for UI, functionality and workflows
-3. *Execute*: run functional, regression, smoke and sanity tests, plus API and database checks
-4. *Report*: log defects with clear reproduction steps
-5. *Retest*: verify every fix and re-run regression
-6. *Document*: keep execution, defect and database validation records up to date
+1. **Understand**: study the SRS and business requirements to find gaps before testing starts
+2. **Design**: write scenarios and test cases, prepare test data for UI, functionality and workflows
+3. **Execute**: run functional, regression, smoke and sanity tests, plus API and database checks
+4. **Report**: log defects with clear reproduction steps
+5. **Retest**: verify every fix and re-run regression
+6. **Document**: keep execution, defect and database validation records up to date
 
 ### Education and certifications
 
-- *B.Tech in Computer Science and Engineering*, College of Engineering Pathanapuram, Kerala · 2021 – 2025 · CGPA 7.85
-- *Manual Testing Certification*, QSpiders
-- *Data Analytics Certification*, QSpiders
+- **B.Tech in Computer Science and Engineering**, College of Engineering Pathanapuram, Kerala · 2021 – 2025 · CGPA 7.85
+- **Manual Testing Certification**, QSpiders
+- **Data Analytics Certification**, QSpiders
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e8f72b,60:1d3a73,100:0b1b3a&height=110&section=footer&animation=fadeIn" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f28c50,55:5b3f8c,100:1e2433&height=110&section=footer&animation=fadeIn" width="100%" alt="footer" />
